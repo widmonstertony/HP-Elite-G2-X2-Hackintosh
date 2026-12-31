@@ -58,3 +58,10 @@ The file list and SHA-256 hashes for this public snapshot are recorded in `EFI-S
 - [Dortania OpenCore Install Guide](https://dortania.github.io/OpenCore-Install-Guide/)
 - [OpenCore Legacy Patcher](https://github.com/dortania/OpenCore-Legacy-Patcher)
 - [OCLP-CustoMac](https://github.com/kgp-macPro/OCLP-CustoMac)
+
+
+## Software license
+
+Original configuration, scripts and documentation by widmonstertony may be used, modified and distributed commercially under the [MIT License](LICENSE). Keep the copyright and permission notice in all copies or substantial portions of the software.
+
+Third-party material, including bootloaders, kexts, firmware, drivers, binaries, patches and artwork, remains under its own terms. Keep all upstream notices.
